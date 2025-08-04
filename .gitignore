@@ -1,0 +1,59 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+.vs/
+
+# Backup & logs
+*.log
+*.tlog
+*.bak
+
+# Dotnet CLI artifacts
+*.dbmdl
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+*.trx
+
+# Others
+*.cache
+*.tmp
+
+# JetBrains Rider
+.idea/
+*.DotSettings.user
+
+# Auto-generated file lists
+Generated\ Files/
+
+# Build directories in subprojects
+Client/bin/
+Client/obj/
+Server/bin/
+Server/obj/
